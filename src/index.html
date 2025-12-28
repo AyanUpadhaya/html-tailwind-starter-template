@@ -1,13 +1,500 @@
-<!doctype html>
+<!DOCTYPE html>
 <html>
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="./style.css" rel="stylesheet">
-</head>
-<body>
-  <h1 class="text-3xl font-bold underline">
-    Hello world!
-  </h1>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <main class="pt-[46px]">
+      <!-- navigation -->
+      <nav id="nav" class="px-[100px]">
+        <div class="max-w-[1720px] mx-auto flex justify-between items-center">
+          <!-- logo -->
+          <img src="./assets/logo.png" class="w-[236px] h-auto" alt="" />
+          <!-- links -->
+          <div class="flex items-center gap-[65px]">
+            <!-- nav links -->
+            <ul class="flex items-center gap-[54px]">
+              <li>
+                <a
+                  class="font-poppins text-[#242323] text-[22px] font-medium"
+                  href="#"
+                  >CATALOGUE</a
+                >
+              </li>
+              <li>
+                <a
+                  class="font-poppins text-[#242323] text-[22px] font-medium"
+                  href="#"
+                  >FASHION</a
+                >
+              </li>
+              <li>
+                <a
+                  class="font-poppins text-[#242323] text-[22px] font-medium"
+                  href="#"
+                  >FAVOURITE</a
+                >
+              </li>
+              <li>
+                <a
+                  class="font-poppins text-[#242323] text-[22px] font-medium"
+                  href="#"
+                  >LIFESTYLE</a
+                >
+              </li>
+            </ul>
+            <!-- button -->
+            <button
+              class="w-[134px] bg-primary py-[13px] px-[22px] rounded-lg text-xl text-[#FEFEFE] font-poppins font-medium shadow-md"
+            >
+              SIGN UP
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      <!-- hero -->
+      <section id="hero" class="mt-[56px] px-[100px] mb-[63px]">
+        <div
+          class="max-w-[1720px] mx-auto bg-[#F4F6F5] pt-[68px] pr-[81px] pl-[93px] flex rounded-[48px]"
+        >
+          <!-- text -->
+          <div class="pb-20 w-full">
+            <!-- heading -->
+            <div class="w-full">
+              <h1
+                class="font-poppins font-[900] text-[80px] leading-tight text-primary mb-10"
+              >
+                <span class="relative inline-block px-2 w-[350px] h-24">
+                  <span
+                    class="absolute inset-0 bg-white translate-y-3 -translate-x-4 -rotate-2 z-10"
+                  ></span>
+                  <span class="absolute z-30 inset-0 px-2 pt-3">
+                    LET'S
+                  </span> </span
+                ><br />
+                <span class="inline-block">EXPLORE</span><br />
+                <span class="relative inline-block px-2 w-[400px] h-24">
+                  <span
+                    class="absolute inset-0 bg-secondary translate-y-3 -translate-x-4 -rotate-2 z-10"
+                  ></span>
+                  <span class="absolute z-30 inset-0 px-2 pt-3">
+                    UNIQUE
+                  </span> </span
+                ><br />
+                <span class="inline-block">CLOTHES.</span>
+              </h1>
+            </div>
+            <!-- para -->
+            <p class="text-[#191818] text-3xl font-poppins font-[400] mb-8">
+              Live for Influential and Innovative fashion!
+            </p>
+
+            <button
+              class="w-[221px] h-auto bg-primary py-[19px] px-10 rounded-lg text-xl text-[#FEFEFE] font-poppins font-medium"
+            >
+              SHOP NOW
+            </button>
+          </div>
+
+          <!-- image -->
+          <div class="h-auto w-full">
+            <img
+              class="w-full h-full"
+              src="./assets/hero_girl.png"
+              alt="hero-girl"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- brands -->
+      <section id="brands" class="bg-secondary mb-[69px]">
+        <div
+          class="max-w-[1720px] mx-auto py-[61px] px-[71px] flex items-center gap-x-[121px]"
+        >
+          <!-- hm -->
+          <div>
+            <img src="./assets/hm.png" alt="hm logo" />
+          </div>
+          <!-- obey -->
+          <div>
+            <img src="./assets/obey.png" alt="obey logo" />
+          </div>
+          <!-- shopify -->
+          <div>
+            <img src="./assets/shopify.png" alt="shopify logo" />
+          </div>
+          <!-- lacoste -->
+          <div>
+            <img src="./assets/lacoste.png" alt="lacoste logo" />
+          </div>
+          <!-- levis -->
+          <div>
+            <img src="./assets/levis.png" alt="levis logo" />
+          </div>
+          <!-- amazon -->
+          <div>
+            <img src="./assets/amazon.png" alt="amazon logo" />
+          </div>
+        </div>
+      </section>
+
+      <!-- new arrivals -->
+      <section id="arrivals" class="mb-[190px] px-[100px]">
+        <div class="max-w-[1720px] mx-auto">
+          <h2
+            class="font-poppins font-[900] text-[48px] text-primary mb-[100px]"
+          >
+            NEW ARRIVALS
+          </h2>
+
+          <!-- cards -->
+
+          <div class="grid grid-cols-3 gap-[90px]">
+            <div>
+              <div class="w-full mb-7">
+                <img src="./assets/hoodies.png" alt="hoodies girl" />
+              </div>
+              <!-- footer text -->
+              <div class="flex items-center justify-between gap-2">
+                <!-- text -->
+                <div class="flex-1">
+                  <h3
+                    class="text-[#191919] font-poppins font-medium text-[32px] mb-[7px]"
+                  >
+                    Hoodies
+                  </h3>
+                  <p class="font-poppins text-2xl font-medium text-[#7F7F7F]">
+                    Explore Now!
+                  </p>
+                </div>
+                <!-- arrow -->
+                <div>
+                  <img src="./assets/arrow.png" alt="arrow icon" />
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="w-full mb-7">
+                <img src="./assets/coats.png" alt="hoodies girl" />
+              </div>
+              <!-- footer text -->
+              <div class="flex items-center justify-between gap-2">
+                <!-- text -->
+                <div class="flex-1">
+                  <h3
+                    class="text-[#191919] font-poppins font-medium text-[32px] mb-[7px]"
+                  >
+                    Coats & Parkas
+                  </h3>
+                  <p class="font-poppins text-2xl font-medium text-[#7F7F7F]">
+                    Explore Now!
+                  </p>
+                </div>
+                <!-- arrow -->
+                <div>
+                  <img src="./assets/arrow.png" alt="arrow icon" />
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="w-full mb-7">
+                <img src="./assets/tshirts.png" alt="hoodies girl" />
+              </div>
+              <!-- footer text -->
+              <div class="flex items-center justify-between gap-2">
+                <!-- text -->
+                <div class="flex-1">
+                  <h3
+                    class="text-[#191919] font-poppins font-medium text-[32px] mb-[7px]"
+                  >
+                    Tees & T-Shirt
+                  </h3>
+                  <p class="font-poppins text-2xl font-medium text-[#7F7F7F]">
+                    Explore Now!
+                  </p>
+                </div>
+                <!-- arrow -->
+                <div>
+                  <img src="./assets/arrow.png" alt="arrow icon" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- offer -->
+      <section id="offer" class="px-[60px] mb-[190px]">
+        <div
+          class="max-w-[1924px] mx-auto flex"
+          style="
+            background-image: url('./assets/rectangle.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          "
+        >
+          <div class="flex-1 h-auto">
+            <img
+              src="./assets/girl.png"
+              class="h-full"
+              alt="offer girl image"
+            />
+          </div>
+          <div class="flex-1 pl-[66px] pt-[128px] pb-[155px]">
+            <!-- heading -->
+            <div class="w-full">
+              <h1
+                class="font-poppins font-[900] text-[111px] leading-tight text-primary mb-[33px]"
+              >
+                <span class="relative inline-block px-2 w-[541px] h-32">
+                  <span
+                    class="absolute inset-0 bg-white translate-y-3 -translate-x-4 -rotate-2 z-10"
+                  ></span>
+                  <span class="absolute z-30 inset-0 px-2 pt-3">
+                    PAYDAY
+                  </span> </span
+                ><br />
+                <span class="inline-block">SALE NOW</span><br />
+              </h1>
+              <p
+                class="font-poppins font-medium text-[#231300] text-[36px] mb-10"
+              >
+                Spend minimal $100 get 30% off<br />
+                voucher code for your next purchase
+              </p>
+              <p class="font-poppins text-primary text-[36px] mb-[51px]">
+                <span class="font-bold"> 1 June - 10 June 2021 </span><br />
+                *Terms & Conditions apply
+              </p>
+
+              <button
+                class="h-auto bg-primary py-[26px] px-[51px] rounded-xl text-[36px] text-[#FEFEFE] font-poppins font-semibold"
+              >
+                SHOP NOW
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- trending -->
+      <section id="trending" class="mb-[219px] px-[100px]">
+        <div class="max-w-[1720px] mx-auto">
+          <h2
+            class="font-poppins font-[900] text-[48px] text-primary mb-[100px]"
+          >
+            Young’s Favourite
+          </h2>
+
+          <!-- cards -->
+
+          <div class="grid grid-cols-2 gap-[47px]">
+            <div>
+              <div class="w-full mb-7">
+                <img src="./assets/trending_instagram.png" alt="hoodies girl" />
+              </div>
+              <!-- footer text -->
+              <div class="flex items-center justify-between gap-2">
+                <!-- text -->
+                <div class="flex-1">
+                  <h3
+                    class="text-[#191919] font-poppins font-medium text-[32px] mb-[7px]"
+                  >
+                    Trending on Instagram
+                  </h3>
+                  <p class="font-poppins text-2xl font-medium text-[#7F7F7F]">
+                    Explore Now!
+                  </p>
+                </div>
+                <!-- arrow -->
+                <div>
+                  <img src="./assets/arrow.png" alt="arrow icon" />
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="w-full mb-7">
+                <img
+                  src="./assets/trending_instagram_two.png"
+                  alt="hoodies girl"
+                />
+              </div>
+              <!-- footer text -->
+              <div class="flex items-center justify-between gap-2">
+                <!-- text -->
+                <div class="flex-1">
+                  <h3
+                    class="text-[#191919] font-poppins font-medium text-[32px] mb-[7px]"
+                  >
+                    All under $40
+                  </h3>
+                  <p class="font-poppins text-2xl font-medium text-[#7F7F7F]">
+                    Explore Now!
+                  </p>
+                </div>
+                <!-- arrow -->
+                <div>
+                  <img src="./assets/arrow.png" alt="arrow icon" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- download app -->
+      <section id="app" class="mb-[219px] px-[118px]">
+        <div class="max-w-[1483px] mx-auto flex items-center">
+          <!-- text -->
+          <div class="flex-1">
+            <h2 class="font-poppins font-[900] text-[48px] text-primary">
+              DOWNLOAD APP & <br />
+              GET THE VOUCHER!
+            </h2>
+
+            <p
+              class="pt-[41px] pb-[65px] font-poppins font-medium text-2xl text-[#7C7C7C] w-full max-w-[445px]"
+            >
+              Get 30% off for first transaction using <br />
+              Rondovision mobile app for now.
+            </p>
+            <div class="flex gap-[19px]">
+              <a href="#">
+                <img src="./assets/app_store.png" alt="apple app store icon" />
+              </a>
+              <a href="#">
+                <img
+                  src="./assets/play_store.png"
+                  alt="google play store icon"
+                />
+              </a>
+            </div>
+          </div>
+          <!-- image -->
+          <div class="flex-1">
+            <img src="./assets/app.png" alt="mobile app preview" />
+          </div>
+        </div>
+      </section>
+      <!-- subscription section -->
+      <section
+        id="subscription"
+        class="bg-secondary pt-[141px] pb-[158px] flex justify-center"
+      >
+        <div>
+          <h2
+            class="text-center font-poppins font-[900] text-white text-[55px]"
+          >
+            JOIN SHOPPING COMMUNITY TO <br />
+            GET MONTHLY PROMO
+          </h2>
+          <p
+            class="mt-[37px] mb-[76px] text-center font-poppins font-[400] text-white text-[32px]"
+          >
+            Type your email down below and be young wild generation
+          </p>
+          <!-- add email -->
+          <div
+            class="bg-white p-[10px] pl-[27px] rounded-xl flex justify-between w-full max-w-[574px] mx-auto"
+          >
+            <input
+              type="email"
+              class="border-0 outline-0 text-2xl placeholder:text-[#767676] flex-1"
+              placeholder="Add your email here"
+            />
+            <button
+              class="w-[161px] h-auto bg-primary py-[17px] px-[38px] rounded-xl text-[33px] text-[#FEFEFE] font-poppins font-medium"
+            >
+              SEND
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- footer -->
+
+      <footer class="bg-primary pt-[119px] pb-[147px] px-[100px]">
+        <div class="max-w-[1920px] mx-auto flex justify-between items-start">
+          <!-- left -->
+          <div class="space-y-8 w-full max-w-[425px]">
+            <h4 class="text-white font-poppins font-semibold text-[40px]">
+              FASHION
+            </h4>
+            <p class="text-2xl text-[#8E8E8E] font-poppins font-[400]">
+              Complete your style with awesome <br />
+              clothes from us.
+            </p>
+            <!-- logos -->
+            <div class="flex gap-[14px]">
+              <a href="#">
+                <img src="./assets/fb.png" alt="facebook icon" />
+              </a>
+              <a href="#">
+                <img src="./assets/insta.png" alt="instagram icon" />
+              </a>
+              <a href="#">
+                <img src="./assets/twitter.png" alt="twitter icon" />
+              </a>
+              <a href="#">
+                <img src="./assets/linkedin.png" alt="linkedin icon" />
+              </a>
+            </div>
+          </div>
+          <!-- right/links -->
+          <div class="flex items-start gap-[188px]">
+            <!-- company -->
+            <ul class="flex flex-col gap-8">
+              <li class="text-white font-poppins text-2xl">Company</li>
+              <li class="font-poppins text-2xl text-[#8E8E8E]">
+                <a href="#">About</a>
+              </li>
+              <li class="font-poppins text-2xl text-[#8E8E8E]">
+                <a href="#">Contact us</a>
+              </li>
+              <li class="font-poppins text-2xl text-[#8E8E8E]">
+                <a href="#">Support</a>
+              </li>
+              <li class="font-poppins text-2xl text-[#8E8E8E]">
+                <a href="#">Careers</a>
+              </li>
+            </ul>
+
+            <!-- quick link -->
+            <ul class="flex flex-col gap-8">
+              <li class="text-white font-poppins text-2xl">Quick Link</li>
+              <li class="font-poppins text-2xl text-[#8E8E8E]">
+                Share location
+              </li>
+              <li class="font-poppins text-2xl text-[#8E8E8E]">
+                Orders tracking
+              </li>
+              <li class="font-poppins text-2xl text-[#8E8E8E]">Size guide</li>
+              <li class="font-poppins text-2xl text-[#8E8E8E]">FAQ's</li>
+            </ul>
+
+            <!-- quick link -->
+            <ul class="flex flex-col gap-8">
+              <li class="text-white font-poppins text-2xl">Legal</li>
+              <li class="font-poppins text-2xl text-[#8E8E8E]">
+                Terms & Conditions
+              </li>
+              <li class="font-poppins text-2xl text-[#8E8E8E]">
+                Privacy Policy
+              </li>
+            </ul>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
 </html>
